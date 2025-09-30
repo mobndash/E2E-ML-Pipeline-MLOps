@@ -14,8 +14,7 @@ EC2 -
    Amazon EC2 (Elastic Compute Cloud) is AWS’s virtual server service.
    To create instance
 Github Actions -
-   GitHub’s built-in automation system. It lets you run workflows (scripts) automatically when something happens in your repo — like pushing code, creating a pull request, or even on a schedule.
-   To facilitate CI-CD
+   GitHub’s built-in automation system. It lets you run workflows (scripts) automatically when something happens in your repo — like pushing code, creating a pull request, or even on a schedule to facilitate CI-CD
 
 ## 📁 Project Structure
 ```
